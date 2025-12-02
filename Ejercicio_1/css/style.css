@@ -1,0 +1,170 @@
+/* Estilo del body */
+body {
+
+  /* Fuente */
+  font-family: Arial, Helvetica, sans-serif;
+
+  /* Ancho máximo de 800px */
+  max-width: 800px;
+
+  /* Centrado */
+  margin: 20px auto;
+
+  /* Separación interna de 20px */
+  padding: 20px;
+
+  /* Color de fondo azul claro */
+  background-color: aliceblue;
+
+}
+
+
+/* Del h1 */
+h1 {
+
+  /* Tamaño de la fuente de 50 pixeles */
+  font-size: 50px;
+
+  /* Color de fuente azul */
+  color: blue;
+
+  /* Centrado */
+  text-align: center;
+
+}
+
+/* Tabla */
+table {
+  /*Colapsamos los bordes*/
+  border-collapse: collapse;
+
+  /*Margen exterior para centrarla*/
+  margin: 20px auto;
+
+  /*Efecto sombra*/
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+  background-color: aquamarine;
+
+}
+
+/* Celdas de la tabla */
+td {
+
+  /* Texto centrado */
+  text-align: center;
+
+  /* Ancho de 60px */
+  width: 60px;
+
+  /* Alto de 60px */
+  height: 60px;
+
+  /* Borde de 2 pixeles, sólido y negro */
+  border: 2px solid black;
+
+}
+
+/* Botones */
+button {
+
+  /* Que pille todo el ancho */
+  width: 100%;
+
+  /* Que pille todo el alto */
+  height: 100%;
+
+  /* Bordes redondeados */
+  border-radius: 10px;
+
+  /* Tamaño de la fuente d e14 pixeles */
+  font-size: 14px;
+
+  /* Fuente en negrita */
+  font-weight: bold;
+
+  /* Color de texto negro */
+  color: black;
+
+  /* Color de fondo gris claro */
+  background-color: lightgrey;
+
+  /* Cursor de la mano con el dedo */
+  cursor: pointer;
+
+}
+
+/* Cambio de color al pasar el cursor por encima del botón */
+button:hover {
+  /* Color de fondo azul */
+  background-color: blue;
+
+  /* Color de fuente blanca */
+  color: white;
+
+  /* Bordes de 2 pixeles, sólido y de color azul oscuro */
+  border: 2px solid darkblue;
+
+  /* Efecto sombra */
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.5);
+}
+
+/* El párrafo con el resultado */
+#resultado {
+  /* Que se comporte como bloque */
+  display: block;
+
+  /* Para que no se desborde */
+  max-width: 100%;
+
+  /* Fuente negrita */
+  font-weight: bold;
+
+  /* Tamaño de fuente de 20 pixeles */
+  font-size: 20px;
+
+  /* Texto centrado */
+  text-align: center;
+
+  /* Margen superior e inferior */
+  margin: 20px auto;
+
+  /* Padding interno */
+  padding: 20px;
+
+  /* Color de fondo */
+  background-color: lightgrey;
+
+  /* Bordes redondeados */
+  border-radius: 10px;
+
+  /* Borde izquierdo */
+  border-left: 5px solid blue;
+
+  /* Borde derecho */
+  border-right: 5px solid blue;
+}
+
+/* Cuando toca un barco */
+#resultado.tocado {
+  background-color: #e8f5e9;
+  /* Azul claro */
+  border-left: 5px solid #4caf50;
+  /* Azul */
+  border-right: 5px solid #4caf50;
+  color: #2e7d32;
+}
+
+/* Cuando toca agua */
+#resultado.agua {
+
+  /* Color de fondo */
+  background-color: #ffebee;
+  /* Rojo claro en los bordes izquierdo y derecho */
+  border-left: 5px solid #f44336;
+  border-right: 5px solid #f44336;
+
+  /* Color de fuente roja oscura */
+  color: #c62828;
+
+}

@@ -1,0 +1,267 @@
+/* Para el body */
+body {
+  /* Tipografías */
+  font-family: Arial, Helvetica, sans-serif;
+
+  /* Ancho máximo de 800 pixeles */
+  max-width: 800px;
+
+  /* Margen para centrar */
+  margin: 20px auto;
+
+  /* Padding interno de 20 pixeles*/
+  padding: 20px;
+
+  /* Color de fondo */
+  background-color: aliceblue;
+}
+
+/* Para el h1 */
+h1 {
+
+  /* Tamaño de la fuente de 80 pixeles */
+  font-size: 80px;
+
+  /* Color de fuente azul */
+  color: blue;
+
+  /* Texto centrado */
+  text-align: center;
+
+}
+
+/* Contenedor general del calendario */
+#calendario {
+  /* Color de fondo blanco */
+  background-color: white;
+
+  /* Separación interna de 20 pixeles */
+  padding: 20px;
+
+  /* Bordes redondeados de 10 pixeles*/
+  border-radius: 10px;
+
+  /* Sombra */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Encabezado del calendario */
+#encabezado {
+  /* Texto centrado */
+  text-align: center;
+
+  /* Separación externa inferior de 20 pixeles*/
+  margin-bottom: 20px;
+}
+
+/* Mes y año */
+#fecha {
+  /* Tamaño de fuente de 35 pixeles */
+  font-size: 35px;
+
+  /* Fuente negrita */
+  font-weight: bold;
+
+  /* Color azul violeta */
+  color: blueviolet;
+
+  /* Separación externa vertical de 10 pixeles */
+  margin: 10px 0;
+}
+
+/* Contenedor botones */
+#botones {
+  /* flexbox para alinear */
+  display: flex;
+
+  /* Centrado horizontalmente */
+  justify-content: center;
+
+  /* Espacio de 20 píxeles entre los botones */
+  gap: 20px;
+
+  /* Margen vertical de 20 píxeles */
+  margin: 20px 0;
+}
+
+/* Botones */
+button {
+
+  /* Borde sólido de 2 píxeles negro */
+  border: 2px solid black;
+
+  /* Bordes redondeados de 10 píxeles */
+  border-radius: 10px;
+
+  /* Texto en negrita */
+  font-weight: bold;
+
+  /* Ancho de 160 píxeles */
+  width: 160px;
+
+  /* Alto fijo de 50 píxeles */
+  height: 50px;
+
+  /* Tamaño de fuente de 16 píxeles */
+  font-size: 16px;
+
+  /* Color de fondo gris claro */
+  background-color: lightgrey;
+
+  /* Texto centrado */
+  text-align: center;
+
+  /* Cursor en forma de mano al pasar por encima */
+  cursor: pointer;
+}
+
+/* Cambio de color al pasar el cursor por encima del botón */
+button:hover {
+  /* Color de fondo azul */
+  background-color: blue;
+
+  /* Color de fuente blanca */
+  color: white;
+
+  /* Bordes de 2 pixeles, sólido y de color azul oscuro */
+  border: 2px solid darkblue;
+
+  /* Efecto sombra */
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.5);
+}
+
+/* Tabla */
+table {
+  /*Colapsamos los bordes*/
+  border-collapse: collapse;
+
+  /*Margen superior de 20 píxeles*/
+  margin-top: 20px;
+
+  /*Ocupa el 100% del ancho disponible*/
+  width: 100%;
+}
+
+/* Encabezados de la tabla */
+th {
+  /* Color de fondo azul */
+  background-color: blue;
+
+  /* Color de la fuente blanca */
+  color: white;
+
+  /* Espaciado interno de 15 píxeles */
+  padding: 15px;
+
+  /* Texto centrado */
+  text-align: center;
+
+  /* Texto en negrita */
+  font-weight: bold;
+
+  /* Borde sólido negro de 2 píxeles */
+  border: 2px solid black;
+}
+
+/* Celdas de la tabla */
+td {
+
+  /* tamaño de fuente de 30 pixeles */
+  font-size: 30px;
+
+  /* Texto centrado */
+  text-align: center;
+
+  /* Alto de 60 píxeles */
+  height: 60px;
+
+  /* Separación interna de 15 píxeles */
+  padding: 15px;
+
+  /* Borde sólido gris claro de 1 píxel */
+  border: 1px solid #ddd;
+
+}
+
+/* Dias vacíos */
+td.dias_vacios {
+  /* Color de fondo muy claro */
+  background-color: #f9f9f9;
+
+  /* Borde más sutil */
+  border: 1px solid #e0e0e0;
+
+  /* El contenido es invisible */
+  color: transparent;
+
+  /* Cursor por defecto */
+  cursor: default;
+}
+
+/* Días del mes */
+td.dias_del_mes {
+
+  /* tamaño de la fuente de 25 pixeles */
+  font-size: 25px;
+
+  /* Fondo blanco */
+  background-color: white;
+
+  /* Color de fuente negro */
+  color: #333;
+
+  /* Cursor de mano con el dedo */
+  cursor: pointer;
+
+  /* Transición suave cuando pasamos el cursor por encima */
+  transition: all 0.3s ease;
+
+}
+
+/* Día actual */
+td.dia_actual {
+
+  /* Color de fondo cyan */
+  background-color: #00bcd4;
+
+  /* Texto en negrita */
+  font-weight: bold;
+
+  /* Color de texto blanco */
+  color: white;
+
+  /* Tamaño de fuente de 28 pixeles */
+  font-size: 28px;
+
+  /* Borde más oscuro */
+  border: 2px solid #0097a7;
+
+  /* Sombra */
+  box-shadow: 0 2px 8px rgba(0, 188, 212, 0.3);
+}
+
+/* Efecto al pasar el cursor por encima de los días del mes */
+td.dias_del_mes:hover {
+
+  /* Tamaño de la fuente de 32 pixeles */
+  font-size: 32px;
+
+  /* Fondo azul intenso */
+  background-color: #2196f3;
+
+  /* Color de fuente azul */
+  color: #1976d2;
+
+  /* Color de la fuente blanca */
+  color: white;
+
+  /* Fuente en negrita */
+  font-weight: bold;
+
+  /* Sombra */
+  box-shadow: 0 4px 12px rgba(33, 150, 243, 0.4);
+
+  /* Para hacer que se suba un poco (le quitamos 2 píxeles a su coordenada y)*/
+  transform: translateY(-2px);
+
+}
